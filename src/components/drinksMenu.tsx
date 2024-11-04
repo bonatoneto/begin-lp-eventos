@@ -1,7 +1,11 @@
 "use client";
 import { Fragment, useState } from "react";
 import { PageContent } from "./pageContent";
-import { drinksInBeerTap, drinksInCocktailShaker, drinkWithWhisky } from "mock/menu";
+import {
+  drinksInBeerTap,
+  drinksInCocktailShaker,
+  drinkWithWhisky,
+} from "mock/menu";
 import { LinkButton } from "./linkButton";
 import { DrinksList } from "./drinksList";
 
@@ -21,7 +25,7 @@ export function DrinksMenu() {
   const [activeTab, setActiveTab] = useState(menuOptions[0].option);
 
   return (
-    <PageContent htmlTag='section'>
+    <PageContent id='catalog' htmlTag='section'>
       <div className='flex flex-col gap-12 -mt-20 mb-32'>
         <h2 className='font-red-hat-display text-[64px] font-bold text-dark-red text-center'>
           Carta de Drinks
@@ -42,13 +46,16 @@ export function DrinksMenu() {
               ))}
             </ul>
           </div>
-          <div className={`${activeTab === "drinks em coqueteleira" ? 'block' : 'hidden'}`}>
+          <div
+            className={`${activeTab === "drinks em coqueteleira" ? "block" : "hidden"}`}>
             <DrinksList drinkList={drinksInCocktailShaker} />
           </div>
-          <div className={`${activeTab === "drinks em chopeira" ? 'block' : 'hidden'}`}>
+          <div
+            className={`${activeTab === "drinks em chopeira" ? "block" : "hidden"}`}>
             <DrinksList drinkList={drinksInBeerTap} />
           </div>
-          <div className={`${activeTab === "drinks com whisky" ? 'block' : 'hidden'}`}>
+          <div
+            className={`${activeTab === "drinks com whisky" ? "block" : "hidden"}`}>
             <DrinksList drinkList={drinkWithWhisky} />
           </div>
           <LinkButton href='#'>Reservar agora</LinkButton>

@@ -66,13 +66,15 @@ export function Features() {
   const [openCard, setOpenCard] = useState(1);
 
   const toggleCard = (id: number) => {
-    console.log('id', id);
-    console.log('estado', openCard);
+    console.log("id", id);
+    console.log("estado", openCard);
     return setOpenCard(openCard === id ? 0 : id);
   };
 
   return (
-    <section className='relative flex items-center justify-center bg-wave-3 bg-cover bg-no-repeat mt-10'>
+    <section
+      id='includes'
+      className='relative flex items-center justify-center bg-wave-3 bg-cover bg-no-repeat mt-10'>
       <PageContent>
         <ul className='flex gap-4 mt-32 mb-[300px]'>
           {pageText[0].cards.map((item, index) => (

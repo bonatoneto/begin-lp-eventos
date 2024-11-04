@@ -4,9 +4,15 @@ type ContentProps = {
   children: React.ReactNode;
   size?: "fullHeight";
   htmlTag?: keyof JSX.IntrinsicElements;
+  id?: string;
 };
 
-export function PageContent({ children, size, htmlTag = "div" }: ContentProps) {
+export function PageContent({
+  children,
+  size,
+  htmlTag = "div",
+  id,
+}: ContentProps) {
   const Component = htmlTag as keyof JSX.IntrinsicElements;
 
   const pageContent = tv({
@@ -18,5 +24,9 @@ export function PageContent({ children, size, htmlTag = "div" }: ContentProps) {
     },
   });
 
-  return <Component className={pageContent({ size })}>{children}</Component>;
+  return (
+    <Component id={id} className={pageContent({ size })}>
+      {children}
+    </Component>
+  );
 }

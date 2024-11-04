@@ -24,7 +24,9 @@ export function Hero() {
   };
 
   return (
-    <section className='mt-24 pt-10 pb-28 bg-wave-1 bg-no-repeat bg-cover'>
+    <section
+      id='hero'
+      className='mt-24 pt-10 pb-28 bg-wave-1 bg-no-repeat bg-cover'>
       <PageContent>
         <div className='flex flex-col items-center gap-12'>
           <div className='flex flex-col items-center gap-6 text-center'>

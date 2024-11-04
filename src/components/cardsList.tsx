@@ -18,7 +18,9 @@ const listTexts = [
 
 export function CardsList() {
   return (
-    <section className='relative pb-40 bg-wave-2 bg-contain bg-no-repeat'>
+    <section
+      id='benefits'
+      className='relative pb-40 bg-wave-2 bg-contain bg-no-repeat'>
       <PageContent>
         <div className='flex flex-col items-center w-full pt-4'>
           <div className='w-full max-w-[680px] z-30'>
