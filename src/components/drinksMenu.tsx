@@ -1,0 +1,59 @@
+"use client";
+import { Fragment, useState } from "react";
+import { PageContent } from "./pageContent";
+import { drinksInBeerTap, drinksInCocktailShaker, drinkWithWhisky } from "mock/menu";
+import { LinkButton } from "./linkButton";
+import { DrinksList } from "./drinksList";
+
+const menuOptions = [
+  {
+    option: "drinks em coqueteleira",
+  },
+  {
+    option: "drinks em chopeira",
+  },
+  {
+    option: "drinks com whisky",
+  },
+];
+
+export function DrinksMenu() {
+  const [activeTab, setActiveTab] = useState(menuOptions[0].option);
+
+  return (
+    <PageContent htmlTag='section'>
+      <div className='flex flex-col gap-12 -mt-20 mb-32'>
+        <h2 className='font-red-hat-display text-[64px] font-bold text-dark-red text-center'>
+          Carta de Drinks
+        </h2>
+        <div className='flex flex-col items-center'>
+          <div className='rounded-[4rem] bg-secondary-light-green p-2 cursor-pointer flex items-center text-xs md:text-base'>
+            <ul className='flex font-bold'>
+              {menuOptions.map((item, index) => (
+                <Fragment key={`${index}-${item.option}`}>
+                  <li
+                    className={`font-red-hat-display uppercase px-4 md:px-8 py-2 ${activeTab === item.option ? "text-secondary-light-green bg-dark-green rounded-[4rem]" : "text-dark-green"}`}
+                    onClick={() => setActiveTab(`${item.option}`)}
+                    onKeyDown={() => setActiveTab(`${item.option}`)}>
+                    {item.option}
+                  </li>
+                  <hr className='bg-[#C0C0C0] mx-4 w-[2px] h-6 self-center last:hidden' />
+                </Fragment>
+              ))}
+            </ul>
+          </div>
+          <div className={`${activeTab === "drinks em coqueteleira" ? 'block' : 'hidden'}`}>
+            <DrinksList drinkList={drinksInCocktailShaker} />
+          </div>
+          <div className={`${activeTab === "drinks em chopeira" ? 'block' : 'hidden'}`}>
+            <DrinksList drinkList={drinksInBeerTap} />
+          </div>
+          <div className={`${activeTab === "drinks com whisky" ? 'block' : 'hidden'}`}>
+            <DrinksList drinkList={drinkWithWhisky} />
+          </div>
+          <LinkButton href='#'>Reservar agora</LinkButton>
+        </div>
+      </div>
+    </PageContent>
+  );
+}
