@@ -11,7 +11,7 @@ export function Form() {
   });
 
   return (
-    <section className='relative bg-dark-red h-screen font-red-hat-display text-red-light'>
+    <section id="form" className='relative bg-dark-red h-screen font-red-hat-display text-red-light'>
       {StepComponent}
     </section>
   );

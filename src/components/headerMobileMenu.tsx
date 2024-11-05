@@ -6,7 +6,7 @@ export function HeaderMobileMenu() {
     <div>
       <ul className='flex flex-col h-screen items-center gap-6 py-16 text-primary-violet font-base font-red-hat-display uppercase'>
         <li>
-          <LinkButton href="#">Reservar agora</LinkButton>
+          <LinkButton href="#form">Reservar agora</LinkButton>
         </li>
         <li>
           <Link href='#hero'>ínicio</Link>

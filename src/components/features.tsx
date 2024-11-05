@@ -119,7 +119,7 @@ export function Features() {
                     />
                   </div>
                   <div className='flex justify-center md:justify-start'>
-                    <LinkButton href='#'>Reservar agora</LinkButton>
+                    <LinkButton href='#form'>Reservar agora</LinkButton>
                   </div>
                 </div>
                 <div className='hidden md:flex justify-center items-center w-full max-w-[440px] h-full rounded-[40px] bg-dark-red'>

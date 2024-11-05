@@ -38,7 +38,7 @@ export function Hero() {
               <strong>R$49,90 por pessoa!</strong>
             </p>
           </div>
-          <CTAButton href='#'>Saiba mais</CTAButton>
+          <CTAButton href='#form'>Saiba mais</CTAButton>
         </div>
         <div className='flex gap-6 justify-center xl:justify-between'>
           <Image

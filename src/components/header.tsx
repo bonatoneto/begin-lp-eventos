@@ -16,7 +16,7 @@ export function Header() {
   }
 
   return (
-    <header className='fixed w-full py-4 md:py-7 top-0 bg-background z-50'>
+    <header className='fixed w-full py-4 md:py-7 top-0 bg-background z-[9999]'>
       <PageContent>
         <div className='flex items-center justify-between'>
           <Image
@@ -48,7 +48,7 @@ export function Header() {
             onClick={handleToggleHeaderMenu}
           />
           <div className="hidden xl:block">
-            <LinkButton href='#'>Reservar Agora</LinkButton>
+            <LinkButton href='#form'>Reservar Agora</LinkButton>
           </div>
         </div>
         {(isMobile && openHeaderMenu) && (

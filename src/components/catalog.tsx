@@ -59,7 +59,7 @@ export function Catalog() {
             <DrinksList drinkList={drinkWithWhisky} />
           </div>
           <div className="hidden md:block">
-            <LinkButton href='#'>Reservar agora</LinkButton>
+            <LinkButton href='#form'>Reservar agora</LinkButton>
           </div>
         </div>
       </div>
