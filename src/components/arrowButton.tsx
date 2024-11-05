@@ -9,7 +9,7 @@ export const ArrowButton = ({ arrowDirection, onClick }: ArrowButtonProps) => {
   return (
     <button
       type="submit"
-      className='border-2 border-red-light py-4 px-8 bg-transparent rounded-full cursor-pointer'
+      className='border md:border-2 border-red-light py-4 px-8 bg-transparent rounded-full cursor-pointer'
       onClick={onClick}
     >
       <Image

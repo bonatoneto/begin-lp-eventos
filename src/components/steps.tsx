@@ -3,17 +3,17 @@
 import { useForm } from "hooks/useForm";
 
 type StepsProps = {
-  currentStep: number
-}
+  currentStep: number;
+};
 
 export const Steps = ({ currentStep }: StepsProps) => {
   const { formComponents } = useForm();
 
   return (
-    <ol className='flex gap-4'>
-      {formComponents.slice(0, - 2).map((item, index) => (
+    <ol className='flex gap-2 md:gap-4'>
+      {formComponents.slice(0, -2).map((item, index) => (
         <li
-          className={`${currentStep !== index + 1 ? "bg-transparent border-2 border-red-light opacity-30 text-red-light" : "bg-red-light"} flex justify-center items-center px-8 py-2 rounded-full text-dark-red max-w-[72px] font-black`}
+          className={`${currentStep !== index + 1 ? "bg-transparent border md:border-2 border-red-light opacity-30 text-red-light" : "bg-red-light"} flex justify-center items-center rounded-full text-dark-red h-8 md:h-10 w-12 md:w-[72px] text-xs md:text-base font-black`}
           key={`${index}-${item.key}`}>
           {index + 1}
         </li>

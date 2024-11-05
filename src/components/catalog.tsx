@@ -26,7 +26,7 @@ export function Catalog() {
 
   return (
     <PageContent id='catalog' htmlTag='section'>
-      <div className='flex flex-col gap-5 md:gap-12 mt-8 md:-mt-20 mb-32'>
+      <div className='flex flex-col gap-5 md:gap-12 mt-8 md:-mt-20 mb-16 md:mb-32'>
         <h2 className='font-red-hat-display text-2xl md:text-[64px] font-bold text-dark-red text-center'>
           Carta de Drinks
         </h2>
@@ -36,12 +36,12 @@ export function Catalog() {
               {menuOptions.map((item, index) => (
                 <Fragment key={`${index}-${item.option}`}>
                   <li
-                    className={`font-red-hat-display uppercase px-4 md:px-8 py-2 ${activeTab === item.option ? "text-secondary-light-green bg-dark-green rounded-[4rem]" : "text-dark-green"}`}
+                    className={`font-red-hat-display uppercase  p-2 sm:px-4 md:px-8 py-2 ${activeTab === item.option ? "text-secondary-light-green bg-dark-green rounded-[4rem]" : "text-dark-green"} text-center`}
                     onClick={() => setActiveTab(`${item.option}`)}
                     onKeyDown={() => setActiveTab(`${item.option}`)}>
                     {item.option}
                   </li>
-                  <hr className='bg-[#C0C0C0] mx-4 w-[2px] h-6 self-center last:hidden' />
+                  <hr className='hidden md:block bg-[#C0C0C0] mx-4 w-[2px] h-6 self-center last:hidden' />
                 </Fragment>
               ))}
             </ul>
@@ -58,7 +58,9 @@ export function Catalog() {
             className={`${activeTab === "drinks com whisky" ? "block" : "hidden"}`}>
             <DrinksList drinkList={drinkWithWhisky} />
           </div>
-          <LinkButton href='#'>Reservar agora</LinkButton>
+          <div className="hidden md:block">
+            <LinkButton href='#'>Reservar agora</LinkButton>
+          </div>
         </div>
       </div>
     </PageContent>

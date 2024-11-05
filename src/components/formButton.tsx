@@ -8,7 +8,7 @@ type FormButtonProps = {
 
 export function FormButton({ children, onClick, variant }: FormButtonProps) {
   const formButton = tv({
-    base: "px-6 py-2 rounded-full font-black uppercase font-red-hat-display",
+    base: "px-6 py-2 rounded-full text-xs md:text-base font-black uppercase font-red-hat-display",
     variants: {
       variant: {
         white: "bg-red-light text-dark-red",

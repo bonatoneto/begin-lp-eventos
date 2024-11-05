@@ -73,7 +73,7 @@ export function Features() {
   return (
     <section
       id='includes'
-      className='relative flex items-center justify-center bg-wave-3-mobile md:bg-wave-3 bg-cover bg-no-repeat mt-10'>
+      className='relative flex items-center justify-center bg-wave-3-mobile md:bg-wave-3 bg-cover bg-no-repeat py-10'>
       <PageContent>
         <ul className='flex gap-4 mt-10 md:mt-32 md:mb-[300px] md:h-[720px]'>
           {pageText[0].cards.map((item, index) => (

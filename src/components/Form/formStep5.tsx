@@ -15,7 +15,7 @@ export const FormStep5 = ({ currentStep, toggleStep }: FormStepProps) => {
   return (
     <FormStep currentStep={currentStep} toggleStep={toggleStep}>
       <div className={`flex flex-col ${isUpgrade === true ? 'gap-4' : 'gap-16'}`}>
-        <h3 className='text-5xl font-bold max-w-2xl text-center'>
+        <h3 className='text-2xl md:text-5xl font-bold max-w-2xl text-center'>
           Que tal fazer um upgrade nesse pedido?
         </h3>
         <div className={`${isUpgrade === false ? 'flex' : 'hidden' } justify-center gap-4`}>

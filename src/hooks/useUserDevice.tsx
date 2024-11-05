@@ -26,7 +26,7 @@ export const useUserDevice = () => {
   }, [handleWindowResize]);
 
   return {
-    isMobile: windowWidth <= MOBILE_BREAKPOINT || windowWidth <= WEB_BREAKPOINT,
+    isMobile: windowWidth <= MOBILE_BREAKPOINT,
     isDesktop: windowWidth >= WEB_BREAKPOINT,
     width: windowWidth,
   };
