@@ -16,7 +16,7 @@ export function PageContent({
   const Component = htmlTag as keyof JSX.IntrinsicElements;
 
   const pageContent = tv({
-    base: " max-w-[1440px] mx-auto px-10 z-20",
+    base: " max-w-[1440px] mx-auto px-6 md:px-10 z-20",
     variants: {
       size: {
         fullHeight: "min-h-screen max-w-[1440px] mx-auto px-10 z-20",

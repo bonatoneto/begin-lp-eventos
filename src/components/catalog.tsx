@@ -21,13 +21,13 @@ const menuOptions = [
   },
 ];
 
-export function DrinksMenu() {
+export function Catalog() {
   const [activeTab, setActiveTab] = useState(menuOptions[0].option);
 
   return (
     <PageContent id='catalog' htmlTag='section'>
-      <div className='flex flex-col gap-12 -mt-20 mb-32'>
-        <h2 className='font-red-hat-display text-[64px] font-bold text-dark-red text-center'>
+      <div className='flex flex-col gap-5 md:gap-12 mt-8 md:-mt-20 mb-32'>
+        <h2 className='font-red-hat-display text-2xl md:text-[64px] font-bold text-dark-red text-center'>
           Carta de Drinks
         </h2>
         <div className='flex flex-col items-center'>

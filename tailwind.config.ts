@@ -29,8 +29,11 @@ const config: Config = {
     },
     backgroundImage: {
       "wave-1": "url('/img/background/wave_1.svg')",
+      "wave-1-mobile": "url('/img/background/wave_1_mobile.svg')",
       "wave-2": "url('/img/background/wave_2.svg')",
-      "wave-3": "url('/img/background/vector.svg')"
+      "wave-2-mobile": "url('/img/background/wave_2_mobile.svg')",
+      "wave-3": "url('/img/background/vector.svg')",
+      "wave-3-mobile": "url('/img/background/wave_3_mobile.svg')"
     },
     animation: {
       'marquee': 'marquee 60s linear infinite',

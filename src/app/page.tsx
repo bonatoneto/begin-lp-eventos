@@ -1,5 +1,5 @@
 import { CardsList } from "components/cardsList";
-import { DrinksMenu } from "components/drinksMenu";
+import { Catalog } from "components/catalog";
 import { Features } from "components/features";
 import { Form } from "components/form";
 import { Hero } from "components/hero";
@@ -10,7 +10,7 @@ export default function Home() {
       <Hero />
       <CardsList />
       <Features />
-      <DrinksMenu />
+      <Catalog />
       <Form />
     </main>
   )
