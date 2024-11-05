@@ -6,6 +6,7 @@ import { PageContent } from "./pageContent";
 import { useState } from "react";
 import { useUserDevice } from "hooks/useUserDevice";
 import { HeaderMobileMenu } from "./headerMobileMenu";
+import Link from "next/link";
 
 export function Header() {
   const [openHeaderMenu, setOpenHeaderMenu] = useState(false)
@@ -19,24 +20,26 @@ export function Header() {
     <header className='fixed w-full py-4 md:py-7 top-0 bg-background z-[9999]'>
       <PageContent>
         <div className='flex items-center justify-between'>
-          <Image
-            src='/img/logo-begin-violet.svg'
-            alt='Logo da Begin'
-            height={40}
-            width={64}
-          />
+          <Link href="#hero">
+            <Image
+              src='/img/logo-begin-violet.svg'
+              alt='Logo da Begin'
+              height={40}
+              width={64}
+            />
+          </Link>
           <ul className='hidden md:flex items-center gap-8 text-primary-violet text-base font-red-hat-display uppercase'>
             <li>
-              <a href='#hero'>ínicio</a>
+              <Link href='#hero'>ínicio</Link>
             </li>
             <li>
-              <a href='#benefits'>benefícios</a>
+              <Link href='#benefits'>benefícios</Link>
             </li>
             <li>
-              <a href='#includes'>o que está incluso?</a>
+              <Link href='#includes'>o que está incluso?</Link>
             </li>
             <li>
-              <a href='#catalog'>carta para drinks</a>
+              <Link href='#catalog'>carta para drinks</Link>
             </li>
           </ul>
           <Image
@@ -52,7 +55,7 @@ export function Header() {
           </div>
         </div>
         {(isMobile && openHeaderMenu) && (
-          <HeaderMobileMenu />
+          <HeaderMobileMenu onLinkClick={handleToggleHeaderMenu} />
         )}
       </PageContent>
     </header>

@@ -15,3 +15,7 @@ html {
   transform: rotate(180deg);
   white-space: nowrap;
 }
+
+.overflow-x-none::-webkit-scrollbar {
+  display: none;
+}

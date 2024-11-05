@@ -71,7 +71,7 @@ export function Hero() {
           />
         </div>
       </PageContent>
-      <div className='absolute flex -ml-2 rotate-[5.657deg] bg-lemon text-primary-violet font-medium p-2 md:p-4 -my-28 md:-mt-36 w-[103vw] z-[10] shadow-xl overflow-hidden'>
+      <div className='absolute flex -ml-2 rotate-[5.657deg] bg-lemon text-primary-violet font-medium p-2 md:p-4 -my-28 md:-mt-36 w-screen z-[10] overflow-hidden shadow-xl'>
         <div className='flex justify-between items-center whitespace-nowrap animate-marquee w-full gap-12 will-change-transform'>
           <div className='flex justify-between w-full gap-6 md:gap-20 font-semibold text-xs md:text-3xl font-red-hat-display'>
             {generateSpans(40)}
