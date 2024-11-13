@@ -34,6 +34,7 @@ export function DrinksList({ drinkList }: DrinkListProps) {
       </div>
       <div className='flex justify-center md:hidden'>
         <FormButton
+          type="button"
           variant='redLight'
           onClick={() => setShowMoreItems(!showMoreItems)}>
           {showMoreItems ? "Ver menos" : "Ver mais"}

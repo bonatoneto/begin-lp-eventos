@@ -1,4 +1,4 @@
-'use client'
+"use client";
 
 import { FormButton } from "components/formButton";
 import { PageContent } from "components/pageContent";
@@ -8,8 +8,10 @@ export function FormStep1({ toggleStep }: FormStepProps) {
   return (
     <PageContent>
       <div className='flex flex-col justify-center items-center h-screen gap-6 md:gap-10 py-16'>
-        <h3 className='text-[40px] text-center md:text-5xl font-bold'>Contrate agora o Bar da Begin</h3>
-        <FormButton variant="white" onClick={() => toggleStep(1)}>
+        <h3 className='text-[40px] text-center md:text-5xl font-bold'>
+          Contrate agora o Bar da Begin
+        </h3>
+        <FormButton variant='white' onClick={() => toggleStep(1)} type='button'>
           Começar
         </FormButton>
         <p className='text-base md:text-2xl text-center'>
