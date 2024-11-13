@@ -1,13 +1,13 @@
 "use client";
 
-import { useForm } from "hooks/useForm";
+import { useStepForm } from "hooks/useStepForm";
 
 type StepsProps = {
   currentStep: number;
 };
 
 export const Steps = ({ currentStep }: StepsProps) => {
-  const { formComponents } = useForm();
+  const { formComponents } = useStepForm();
 
   return (
     <ol className='flex gap-2 md:gap-4'>

@@ -47,6 +47,7 @@ export function Hero() {
             width={274}
             height={320}
             className='hidden xl:block relative -top-32'
+            priority
           />
           <Image
             src='/img/hero/balcao.svg'
@@ -54,6 +55,7 @@ export function Hero() {
             width={654}
             height={551}
             className='hidden md:block relative top-8'
+            priority
           />
           <Image
             src='/img/hero/balcao-mobile.svg'
@@ -61,6 +63,7 @@ export function Hero() {
             width={288}
             height={258}
             className='block md:hidden'
+            priority
           />
           <Image
             src='/img/hero/red_light_drink.svg'
@@ -68,6 +71,7 @@ export function Hero() {
             width={293}
             height={320}
             className='hidden xl:block relative top-14 left-10 z-40'
+            priority
           />
         </div>
       </PageContent>
