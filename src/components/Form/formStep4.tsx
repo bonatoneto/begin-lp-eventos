@@ -41,14 +41,14 @@ export const FormStep4 = ({ toggleStep, currentStep }: FormStepProps) => {
       </div>
       <ul className='flex justify-center max-w-[560px] flex-wrap gap-8'>
         {[
-          "Orange Spritz",
-          "Mojito",
-          "Moskow Mule",
-          "Olha o Mate!",
-          "Pinã Colada Fresh",
-          "Cuba Libre",
-          "Gin Tônica",
-          "Gin Fizz",
+          "ICE COM MORANGO",
+          "OLHA O MATE!",
+          "ORANGE SPRITZ",
+          "CUBA LIBRE",
+          "MOSCOW MULE",
+          "GIN TÔNICA BEGIN",
+          "GIN TÔNICA TROPICAL",
+          "GIN TÔNICA FRUTAS VERMELHAS",
         ].map((label, index) => (
           <li key={`${index}-${label}`}>
             <CheckBoxInput

@@ -41,7 +41,12 @@ export const FormStep6 = ({ currentStep, toggleStep }: FormStepProps) => {
           </p>
         </div>
         <ul className='flex flex-wrap mx-auto max-w-[560px] gap-8 justify-center'>
-          {["Daiquiri", "Gimlet", "Caipirinhas"].map((label, index) => (
+          {["DAIQUIRI DE LIMÃO", "DAIQUIRI TROPICAL", "DAIQUIRI DE MORANGO", "GIMLET DE LIMÃO","GIMLET TROPICAL","GIMLET DE MORANGO", 
+          "CAIPIRINHA DE LIMÃO", "CAIPIROSKA DE LIMÃO", "CAIPIROSKA DE MORANGO", "CAIPIROSKA DE MARACUJÁ",  "CAIPIROSKA TROPICAL",
+          "CAIPIROSKA DE FRUTAS VERMELHAS", "CAIPIROSKA DE AMORA","CAIPIROSKA DE ABACAXI","CAIPIROSKA DE KIWI",
+          "PIÑA COLADA BEGIN",
+
+          ].map((label, index) => (
             <li key={`${index}-${label}`}>
               <CheckBoxInput
                 id={`option-${index + 1}`}

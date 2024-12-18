@@ -15,8 +15,7 @@ export function FormStep1({ toggleStep }: FormStepProps) {
           Começar
         </FormButton>
         <p className='text-base md:text-2xl text-center'>
-          É rápido, leva 30 segundos para curtir a sua festa na tranquilidade!
-        </p>
+        É rapidinho! Você só precisa nos passar os detalhes da sua festa e escolher os drinks do seu bar!        </p>
         <p className='text-xs md:text-base absolute bottom-16'>
           Ou se preferir fale agora com um de nossos atendentes!
         </p>
