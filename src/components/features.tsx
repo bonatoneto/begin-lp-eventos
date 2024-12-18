@@ -56,6 +56,7 @@ const pageText: PageText[] = [
           { text: "Equipe treinada e uniformizada (camiseta preta e avental)" },
           { text: "Copos Begin de acrílico cristal" },
           { text: "Destilados e misturas dos drinks escolhidos" },
+        { text: "Drinks com whisky a sua escolha são 3 opções " },
         ],
       },
     ],
