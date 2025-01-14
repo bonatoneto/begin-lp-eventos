@@ -13,7 +13,7 @@ export default function Footer() {
             </li>
             <li>
               *Para eventos com menos de 25 pessoas, será considerado o
-              orçamento mínimo de R$1.250 (25 pessoas)
+              orçamento mínimo de R$1.622,50 (25 pessoas)
             </li>
           </ul>
           <div className='flex flex-col md-flex-row gap-3 items-center'>

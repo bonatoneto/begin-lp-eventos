@@ -35,7 +35,7 @@ export function Hero() {
             </h1>
             <p className='text-3xl md:text-7xl font-red-hat-display text-primary-violet'>
               <strong>Open bar de drinks + chopp</strong> no seu evento por{" "}
-              <strong>R$69,90 por pessoa!</strong>
+              <strong>R$64,90 por pessoa!</strong>
             </p>
           </div>
           <CTAButton href='#form'>Saiba mais</CTAButton>
